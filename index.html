@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="styles.css" />
+		<title>Gossip</title>
+	</head>
+	<body>
+		<header>
+			<h1>Node Manager</h1>
+		</header>
+		<main>
+			<aside>
+				<div class="section">
+					<h2>Known Peers</h2>
+					<div id="peer-list" class="peer-list">Loading...</div>
+				</div>
+				<div class="section">
+					<h2>Current Word List</h2>
+					<div id="word-list">
+						<span class="word-row">
+							<div id="word-index-0" class="word-index">0</div>
+							<div id="word-0" class="word"></div>
+						</span>
+						<span class="word-row">
+							<div id="word-index-1" class="word-index">1</div>
+							<div id="word-1" class="word"></div>
+						</span>
+						<span class="word-row">
+							<div id="word-index-2" class="word-index">2</div>
+							<div id="word-2" class="word"></div>
+						</span>
+						<span class="word-row">
+							<div id="word-index-3" class="word-index">3</div>
+							<div id="word-3" class="word"></div>
+						</span>
+						<span class="word-row">
+							<div id="word-index-4" class="word-index">4</div>
+							<div id="word-4" class="word"></div>
+						</span>
+					</div>
+				</div>
+			</aside>
+			<aside>
+				<div class="section">
+					<h2>Run Consensus</h2>
+					<p>
+						Run a consensus on some database entry. Enter the index and the word you want to run a
+						consensus on.
+					</p>
+					<span class="consensus-selector">
+						<div>
+							<label>Index</label>
+							<div id="index-selector">
+								<button class="index-button selected">0</button>
+								<button class="index-button">1</button>
+								<button class="index-button">2</button>
+								<button class="index-button">3</button>
+								<button class="index-button">4</button>
+							</div>
+						</div>
+						<div>
+							<label>Word</label>
+							<input id="word-input" type="text" placeholder="Enter a word..." />
+						</div>
+						<div id="consensus-status-container"></div>
+						<button id="run-consensus-button" type="button">Run Consensus</button>
+					</span>
+				</div>
+				<div class="section">
+					<h2>Honesty</h2>
+					<div class="honesty-container">
+						<div class="buttons-container">
+							<button id="truth-button" type="button" class="selected">Truth</button>
+							<button id="lie-button" type="button" class="lie-button">Lie</button>
+						</div>
+						<div id="lie-container" class="lie-container hidden">
+							<input
+								id="lie-input"
+								type="text"
+								maxlength="24"
+								placeholder="Enter a word to lie with..."
+							/>
+							<button id="submit-lie-button" type="button">Submit</button>
+						</div>
+						<div id="honesty-status-container"></div>
+					</div>
+				</div>
+			</aside>
+		</main>
+		<script src="main.js"></script>
+	</body>
+</html>
